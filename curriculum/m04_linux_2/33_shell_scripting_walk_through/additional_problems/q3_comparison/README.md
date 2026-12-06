@@ -10,7 +10,7 @@ Alex writes `if [ "05" = "5" ]; then echo "equal"; fi` and nothing is printed. W
 
 ## Options
 
-- **A.** `=` requires double brackets `[[ ]]` to work.
-- **B.** `=` performs text comparison.
-- **C.** The variable must be quoted for `=` to work.
-- **D.** `=` only works with single-digit numbers.
+- [ ] **A.** `=` requires double brackets `[[ ]]` to work.
+- [ ] **B.** `=` performs text comparison.
+- [ ] **C.** The variable must be quoted for `=` to work.
+- [ ] **D.** `=` only works with single-digit numbers.

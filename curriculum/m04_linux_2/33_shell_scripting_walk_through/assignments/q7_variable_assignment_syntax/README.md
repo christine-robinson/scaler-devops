@@ -10,7 +10,7 @@ Alex writes `SERVER NAME = "web-01"` and gets a "command not found" error. What 
 
 ## Options
 
-- **A.** `SERVER NAME="web-01"` (no spaces allowed)
-- **B.** `SERVER_NAME = "web-01"` (spaces required around `=`)
-- **C.** `set SERVER_NAME "web-01"`
-- **D.** `SERVER_NAME="web-01"` (no spaces around `=`)
+- [ ] **A.** `SERVER NAME="web-01"` (no spaces allowed)
+- [ ] **B.** `SERVER_NAME = "web-01"` (spaces required around `=`)
+- [ ] **C.** `set SERVER_NAME "web-01"`
+- [ ] **D.** `SERVER_NAME="web-01"` (no spaces around `=`)

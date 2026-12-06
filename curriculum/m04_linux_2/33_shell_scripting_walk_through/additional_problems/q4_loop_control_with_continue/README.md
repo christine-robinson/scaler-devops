@@ -10,7 +10,7 @@ A script loops over log lines and calls `continue` whenever it sees an `INFO` li
 
 ## Options
 
-- **A.** The script exits at the first `INFO` line.
-- **B.** `continue` restarts the loop from the beginning.
-- **C.** The rest of the current loop iteration is skipped.
-- **D.** `INFO` lines are deleted from the file.
+- [ ] **A.** The script exits at the first `INFO` line.
+- [ ] **B.** `continue` restarts the loop from the beginning.
+- [ ] **C.** The rest of the current loop iteration is skipped.
+- [ ] **D.** `INFO` lines are deleted from the file.

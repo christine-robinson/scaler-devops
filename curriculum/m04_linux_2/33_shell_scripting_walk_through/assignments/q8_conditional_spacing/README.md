@@ -10,7 +10,7 @@ Alex writes `if [$CPU_USAGE -gt 80]; then` and gets a syntax error. What is the 
 
 ## Options
 
-- **A.** Brackets are deprecated; use `test` only.
-- **B.** Spaces are required inside the brackets: `[ $CPU_USAGE -gt 80 ]`.
-- **C.** The variable must be quoted: `["$CPU_USAGE" -gt 80]`.
-- **D.** There should be no `;` after the bracket.
+- [ ] **A.** Brackets are deprecated; use `test` only.
+- [ ] **B.** Spaces are required inside the brackets: `[ $CPU_USAGE -gt 80 ]`.
+- [ ] **C.** The variable must be quoted: `["$CPU_USAGE" -gt 80]`.
+- [ ] **D.** There should be no `;` after the bracket.

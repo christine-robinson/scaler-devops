@@ -10,7 +10,7 @@ A script's `case` statement has the pattern `start|stop)`. An operator runs it w
 
 ## Options
 
-- **A.** `start|stop` matches because `case` is case-insensitive by default.
-- **B.** The script errors because `|` is only valid inside `[[ ]]`.
-- **C.** The `start` branch runs because Bash lowercases arguments.
-- **D.** The `*)` default branch runs because `case` matching is case-sensitive.
+- [ ] **A.** `start|stop` matches because `case` is case-insensitive by default.
+- [ ] **B.** The script errors because `|` is only valid inside `[[ ]]`.
+- [ ] **C.** The `start` branch runs because Bash lowercases arguments.
+- [ ] **D.** The `*)` default branch runs because `case` matching is case-sensitive.

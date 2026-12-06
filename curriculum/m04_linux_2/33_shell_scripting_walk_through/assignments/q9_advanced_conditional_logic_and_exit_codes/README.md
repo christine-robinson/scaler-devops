@@ -10,7 +10,7 @@ The script must print `Ready` only if `/var/log/system.log` exists **and** the c
 
 ## Options
 
-**A**
+- [ ] **A**
 
 ```bash
 if [ -f "/var/log/system.log" ] && [ "$USER" == "admin" ]; then
@@ -20,7 +20,7 @@ else
 fi
 ```
 
-**B**
+- [ ] **B**
 
 ```bash
 if [[ -d "/var/log/system.log" || "$USER" == "admin" ]]; then
@@ -30,7 +30,7 @@ else
 fi
 ```
 
-**C**
+- [ ] **C**
 
 ```bash
 [ -f "/var/log/system.log" ]
@@ -40,7 +40,7 @@ fi
 exit 1
 ```
 
-**D**
+- [ ] **D**
 
 ```bash
 test -f "/var/log/system.log" -o "$USER" == "admin"

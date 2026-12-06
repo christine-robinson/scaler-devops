@@ -10,7 +10,7 @@ Alex sets `file_path="/home/alice/my documents/report.txt"` and runs `ls $file_p
 
 ## Options
 
-- **A.** The variable was assigned without `export`, so it has no value.
-- **B.** Without quotes, the shell splits on spaces and passes two separate arguments to `ls`.
-- **C.** `ls` does not accept variables as arguments.
-- **D.** The path contains uppercase letters, which are not allowed.
+- [ ] **A.** The variable was assigned without `export`, so it has no value.
+- [ ] **B.** Without quotes, the shell splits on spaces and passes two separate arguments to `ls`.
+- [ ] **C.** `ls` does not accept variables as arguments.
+- [ ] **D.** The path contains uppercase letters, which are not allowed.

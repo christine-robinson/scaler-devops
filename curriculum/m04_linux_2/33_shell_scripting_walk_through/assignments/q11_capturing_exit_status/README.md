@@ -10,7 +10,7 @@ In the "Crash Loop" logic, Alex runs a command and immediately checks `if [ $? -
 
 ## Options
 
-- **A.** The process ID (PID) of the last command.
-- **B.** The output (stdout) of the last command.
-- **C.** The exit status of the most recently executed command (0 = success, non-zero = failure).
-- **D.** The number of background jobs currently running.
+- [ ] **A.** The process ID (PID) of the last command.
+- [ ] **B.** The output (stdout) of the last command.
+- [ ] **C.** The exit status of the most recently executed command (0 = success, non-zero = failure).
+- [ ] **D.** The number of background jobs currently running.

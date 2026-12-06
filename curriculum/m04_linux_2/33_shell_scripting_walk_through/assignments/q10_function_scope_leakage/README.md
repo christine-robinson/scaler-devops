@@ -10,7 +10,7 @@ Inside the function `greet_server`, Alex sets `SERVER=$1`. After the function ru
 
 ## Options
 
-- **A.** `private SERVER=$1`
-- **B.** `readonly SERVER=$1`
-- **C.** `local SERVER=$1`
-- **D.** `scope SERVER=$1`
+- [ ] **A.** `private SERVER=$1`
+- [ ] **B.** `readonly SERVER=$1`
+- [ ] **C.** `local SERVER=$1`
+- [ ] **D.** `scope SERVER=$1`
