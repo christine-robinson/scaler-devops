@@ -13,11 +13,13 @@ A deployment wrapper must wait for a legacy database to finish starting. The DB 
 Create `/home/user/wait_for_db.sh`.
 
 1. **Configuration** (top of script)
+
    ```bash
    LOCK_FILE="/tmp/db_ready"
    MAX_RETRIES=3
    COUNT=0
    ```
+
 2. **Polling loop:** use Bash's `until` loop, running until the retry limit is reached. On each pass:
    - If `LOCK_FILE` exists: print `Database connected.` and exit `0`.
    - Otherwise: print `Waiting for database…`

@@ -16,7 +16,7 @@ Create `/home/user/agent_monitor.sh`.
 2. **Input handling:** take one argument (`$1`) as the check type:
 
 | `$1` | Logic | Output |
-|------|-------|--------|
+| --- | --- | --- |
 | `cpu` | load > 80 | `Result: CPU Critical` |
 | | load > 60 (and ≤ 80) | `Result: CPU Elevated` |
 | | otherwise | `Result: CPU Normal` |

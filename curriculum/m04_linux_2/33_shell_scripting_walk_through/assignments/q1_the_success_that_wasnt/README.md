@@ -13,4 +13,4 @@ A beta **Debug Simulator** exercise: you're dropped into a simulated environment
 
 ## Notes
 
-_Write the scenario and your RCA findings here after attempting it._
+*Write the scenario and your RCA findings here after attempting it.*

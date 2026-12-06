@@ -11,6 +11,7 @@ The script must print `Ready` only if `/var/log/system.log` exists **and** the c
 ## Options
 
 **A**
+
 ```bash
 if [ -f "/var/log/system.log" ] && [ "$USER" == "admin" ]; then
     echo "Ready"
@@ -20,6 +21,7 @@ fi
 ```
 
 **B**
+
 ```bash
 if [[ -d "/var/log/system.log" || "$USER" == "admin" ]]; then
     echo "Ready"
@@ -29,6 +31,7 @@ fi
 ```
 
 **C**
+
 ```bash
 [ -f "/var/log/system.log" ]
 if [ $? -eq 0 ]; then
@@ -38,6 +41,7 @@ exit 1
 ```
 
 **D**
+
 ```bash
 test -f "/var/log/system.log" -o "$USER" == "admin"
 if [ $? -eq 0 ]; then echo "Ready"; else exit 1; fi

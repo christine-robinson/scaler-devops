@@ -16,9 +16,11 @@ Create `/home/user/audit_logger.sh`.
    - `SERVER_NAME` = `prod-db-01`
    - `TRANSACTION_FEE` = the literal string `$0.05` (the `$` must be stored as text)
 2. **Build `AUDIT_ENTRY`** as a single variable in this format:
-   ```
+
+   ```txt
    [<Timestamp>] User: <System_User> | Server: <Server_Name> | Fee: <Transaction_Fee>
    ```
+
    - `<Timestamp>`: from `date` via command substitution
    - `<System_User>`: the `$USER` environment variable
    - `<Server_Name>`: expand `SERVER_NAME`
@@ -27,7 +29,7 @@ Create `/home/user/audit_logger.sh`.
 
 ## Expected output (example)
 
-```
+```txt
 [Tue Oct 24 10:00:00 UTC 2023] User: student | Server: prod-db-01 | Fee: $0.05
 ```
 

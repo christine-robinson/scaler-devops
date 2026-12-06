@@ -1,11 +1,11 @@
 # Day 33 - Shell scripting walk through
 
-Class: https://www.scaler.com/academy/mentee-dashboard/class/577355/assignment/problems/277432/
+Class: [Scaler dashboard](https://www.scaler.com/academy/mentee-dashboard/class/577355/assignment/problems/277432/)
 
 ## Assignment (12)
 
 | # | Problem | Type | Status |
-|---|---------|------|--------|
+| --- | --- | --- | --- |
 | 1 | [The Success That Wasn't](assignments/q1_the_success_that_wasnt) | Debug simulator | Unsolved |
 | 2 | [The "Audit Log" Builder](assignments/q2_the_audit_log_builder) | Lab | Solved |
 | 3 | [The "Service" Poller](assignments/q3_the_service_poller) | Lab | Solved |
@@ -22,7 +22,7 @@ Class: https://www.scaler.com/academy/mentee-dashboard/class/577355/assignment/p
 ## Additional Problems (6)
 
 | # | Problem | Type | Status |
-|---|---------|------|--------|
+| --- | --- | --- | --- |
 | 1 | [The "System Status" Reporter](additional_problems/q1_the_system_status_reporter) | Lab, Easy | Unsolved |
 | 2 | [Quoting and Word Splitting](additional_problems/q2_quoting_and_word_splitting) | MCQ, Medium | Solved |
 | 3 | [Comparison](additional_problems/q3_comparison) | MCQ, Medium | Unsolved |
