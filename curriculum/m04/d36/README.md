@@ -1,6 +1,16 @@
 # Day 36: Shell scripting for DevOps - filesystem management
 
 - **Module:** Linux Shell Scripting and Computer Systems 2
+- **Class:** [Scaler dashboard](https://www.scaler.com/academy/mentee-dashboard/class/577366/assignment/problems)
+
+## Assignment (4)
+
+| # | Problem | Type | Status |
+| --- | --- | --- | --- |
+| 1 | [Persistent Background Jobs](assignments/q1_persistent_background_jobs) | MCQ, Medium | Solved |
+| 2 | [Filesystem vs Directory Usage](assignments/q2_filesystem_vs_directory_usage) | MCQ, Medium | Solved |
+| 3 | [Identifying Devices](assignments/q3_identifying_devices) | MCQ, Medium | Solved |
+| 4 | [Filesystem Type Extraction](assignments/q4_filesystem_type_extraction) | MCQ, Medium | Solved |
 
 ## Revision Notes
 
