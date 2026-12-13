@@ -1,8 +1,6 @@
 # Q3. Identifying Devices
 
 - **Type:** MCQ
-- **Status:** Solved
-- **Link:** [Scaler](https://www.scaler.com/academy/mentee-dashboard/class/577366/assignment/problems/277469)
 
 ## Question
 

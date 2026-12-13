@@ -1,8 +1,6 @@
 # Q4. Filesystem Type Extraction
 
 - **Type:** MCQ
-- **Status:** Solved
-- **Link:** [Scaler](https://www.scaler.com/academy/mentee-dashboard/class/577366/assignment/problems/277475)
 
 ## Question
 
