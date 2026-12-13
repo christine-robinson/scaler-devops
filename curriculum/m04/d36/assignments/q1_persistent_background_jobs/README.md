@@ -1,6 +1,4 @@
-# Q1. Persistent Background Jobs
-
-- **Type:** MCQ
+# Q1. Persistent Background Jobs (MCQ)
 
 ## Question
 

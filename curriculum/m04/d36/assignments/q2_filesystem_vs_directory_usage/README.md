@@ -1,6 +1,4 @@
-# Q2. Filesystem vs Directory Usage
-
-- **Type:** MCQ
+# Q2. Filesystem vs Directory Usage (MCQ)
 
 ## Question
 
