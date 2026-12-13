@@ -1,8 +1,4 @@
-# Q2. Barrier Synchronization
-
-- **Type:** MCQ
-- **Status:** Solved
-- **Link:** [Scaler](https://www.scaler.com/academy/mentee-dashboard/class/577366/homework/problems/277409)
+# Q2. Barrier Synchronization (MCQ)
 
 ## Question
 

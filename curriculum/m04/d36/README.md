@@ -16,11 +16,11 @@
 
 | # | Problem | Type | Status |
 | --- | --- | --- | --- |
-| 1 | [Efficient Parallel Waiting](additional_problems/q1_efficient_parallel_waiting) | MCQ, Medium | Attempted |
-| 2 | [Barrier Synchronization](additional_problems/q2_barrier_synchronization) | MCQ, Medium | Solved |
-| 3 | [The "Mount" Verifier](additional_problems/q3_the_mount_verifier) | Lab, Medium | Unsolved |
-| 4 | [Writability Check](additional_problems/q4_writability_check) | MCQ, Medium | Solved |
-| 5 | [UUID vs Device Name](additional_problems/q5_uuid_vs_device_name) | MCQ, Medium | Solved |
+| 1 | [Efficient Parallel Waiting](assignments/additional/q1_efficient_parallel_waiting) | MCQ, Medium | Attempted |
+| 2 | [Barrier Synchronization](assignments/additional/q2_barrier_synchronization) | MCQ, Medium | Solved |
+| 3 | [The "Mount" Verifier](assignments/additional/q3_the_mount_verifier) | Lab, Medium | Unsolved |
+| 4 | [Writability Check](assignments/additional/q4_writability_check) | MCQ, Medium | Solved |
+| 5 | [UUID vs Device Name](assignments/additional/q5_uuid_vs_device_name) | MCQ, Medium | Solved |
 
 ## Revision Notes
 

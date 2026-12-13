@@ -1,8 +1,4 @@
-# Q4. Writability Check
-
-- **Type:** MCQ
-- **Status:** Solved
-- **Link:** [Scaler](https://www.scaler.com/academy/mentee-dashboard/class/577366/homework/problems/277477)
+# Q4. Writability Check (MCQ)
 
 ## Question
 
