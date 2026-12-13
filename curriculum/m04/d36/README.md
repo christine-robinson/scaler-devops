@@ -12,6 +12,16 @@
 | 3 | [Identifying Devices](assignments/q3_identifying_devices) | MCQ, Medium | Solved |
 | 4 | [Filesystem Type Extraction](assignments/q4_filesystem_type_extraction) | MCQ, Medium | Solved |
 
+## Additional Problems (5)
+
+| # | Problem | Type | Status |
+| --- | --- | --- | --- |
+| 1 | [Efficient Parallel Waiting](additional_problems/q1_efficient_parallel_waiting) | MCQ, Medium | Attempted |
+| 2 | [Barrier Synchronization](additional_problems/q2_barrier_synchronization) | MCQ, Medium | Solved |
+| 3 | [The "Mount" Verifier](additional_problems/q3_the_mount_verifier) | Lab, Medium | Unsolved |
+| 4 | [Writability Check](additional_problems/q4_writability_check) | MCQ, Medium | Solved |
+| 5 | [UUID vs Device Name](additional_problems/q5_uuid_vs_device_name) | MCQ, Medium | Solved |
+
 ## Revision Notes
 
 ### Overview
