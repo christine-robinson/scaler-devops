@@ -1,6 +1,4 @@
-# Q4. Filesystem Type Extraction
-
-- **Type:** MCQ
+# Q4. Filesystem Type Extraction (MCQ)
 
 ## Question
 

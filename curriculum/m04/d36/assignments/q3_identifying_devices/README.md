@@ -1,6 +1,4 @@
-# Q3. Identifying Devices
-
-- **Type:** MCQ
+# Q3. Identifying Devices (MCQ)
 
 ## Question
 
