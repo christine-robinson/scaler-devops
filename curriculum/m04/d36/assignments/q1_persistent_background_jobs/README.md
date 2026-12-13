@@ -1,8 +1,6 @@
 # Q1. Persistent Background Jobs
 
 - **Type:** MCQ
-- **Status:** Solved
-- **Link:** [Scaler](https://www.scaler.com/academy/mentee-dashboard/class/577366/assignment/problems/277404)
 
 ## Question
 
