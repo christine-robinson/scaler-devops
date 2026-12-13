@@ -1,8 +1,4 @@
-# Q1. Efficient Parallel Waiting
-
-- **Type:** MCQ
-- **Status:** Attempted
-- **Link:** [Scaler](https://www.scaler.com/academy/mentee-dashboard/class/577366/homework/problems/277408)
+# Q1. Efficient Parallel Waiting (MCQ)
 
 ## Question
 

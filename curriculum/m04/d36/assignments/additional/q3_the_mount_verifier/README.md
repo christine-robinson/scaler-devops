@@ -1,8 +1,4 @@
-# Q3. The "Mount" Verifier
-
-- **Type:** Lab
-- **Status:** Unsolved
-- **Link:** [Scaler](https://www.scaler.com/academy/mentee-dashboard/class/577366/homework/problems/277459)
+# Q3. The "Mount" Verifier (Lab)
 
 ## Scenario
 

@@ -1,8 +1,4 @@
-# Q5. UUID vs Device Name
-
-- **Type:** MCQ
-- **Status:** Solved
-- **Link:** [Scaler](https://www.scaler.com/academy/mentee-dashboard/class/577366/homework/problems/289827)
+# Q5. UUID vs Device Name (MCQ)
 
 ## Question
 
