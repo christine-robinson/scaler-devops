@@ -7,7 +7,7 @@
 You need to launch a long-running backup script named `backup.sh` in the background. It is critical that this script continues running even if you disconnect your SSH session or close the terminal. Which command achieves this?
 
 - [ ] **A.** `./backup.sh &`
-- [ ] **B.** `nohup ./backup.sh &`
+- [x] **B.** `nohup ./backup.sh &`
 - [ ] **C.** `jobs ./backup.sh`
 - [ ] **D.** `ctrl+z` then `bg`
 
@@ -18,7 +18,7 @@ Maya is investigating a storage alert on the production server. The monitoring d
 Which command should she use to get a high-level overview of the available space on the entire root filesystem, rather than just the size of a specific folder?
 
 - [ ] **A.** `ls -lh /`
-- [ ] **B.** `df -h /`
+- [x] **B.** `df -h /`
 - [ ] **C.** `du -h --max-depth=1 /`
 - [ ] **D.** `mount | grep root`
 
@@ -30,7 +30,7 @@ According to her "Golden Rule," which identifier should she use in `/etc/fstab` 
 
 - [ ] **A.** The Partition Label (e.g., `DATA_DRIVE`)
 - [ ] **B.** The Device Name (e.g., `/dev/sdb1`)
-- [ ] **C.** The UUID (e.g., `a1b2-c3d4-e5f6`)
+- [x] **C.** The UUID (e.g., `a1b2-c3d4-e5f6`)
 - [ ] **D.** The SCSI ID (e.g., `scsi-0:0:1:0`)
 
 ### Q4. Filesystem Type Extraction (MCQ)
@@ -40,7 +40,7 @@ Maya needs to format a new partition, but she wants to double-check that she isn
 Which command pipeline achieves this?
 
 - [ ] **A.** `ls -l /dev/sdb1`
-- [ ] **B.** `df -T /dev/sdb1 | tail -1 | awk '{print $2}'`
+- [x] **B.** `df -T /dev/sdb1 | tail -1 | awk '{print $2}'`
 - [ ] **C.** `mount | grep sdb1`
 - [ ] **D.** `cat /etc/fstab | grep sdb1`
 
@@ -51,7 +51,7 @@ Which command pipeline achieves this?
 You are writing a "Batch Processor" that runs 10 jobs but limits concurrency to 2 jobs at a time. Inside your loop, you need a command that pauses ONLY until the next available slot opens up (i.e., when one background job finishes). Which command is used?
 
 - [ ] **A.** `wait`
-- [ ] **B.** `wait -n`
+- [x] **B.** `wait -n`
 - [ ] **C.** `sleep 1`
 - [ ] **D.** `fg %1`
 
@@ -61,7 +61,7 @@ At the very end of your "Batch Processor" script, you issue the `wait` command w
 
 - [ ] **A.** It forces the script to exit immediately.
 - [ ] **B.** It pauses until the first background process finishes, then exits.
-- [ ] **C.** It acts as a barrier, pausing until ALL currently running background processes have finished.
+- [x] **C.** It acts as a barrier, pausing until ALL currently running background processes have finished.
 - [ ] **D.** It sends a termination signal to all background processes.
 
 ### Q3. The "Mount" Verifier (Lab)
@@ -114,6 +114,37 @@ Status: Healthy
 Error: Not mounted
 ```
 
+#### Solution
+
+```bash
+#!/usr/bin/env bash
+
+# Target mount point to check
+MOUNT_POINT="/mnt/data"
+
+# Step 1: Is it actually a mount point?
+# mountpoint -q is silent and returns non-zero if the path is not mounted
+if ! mountpoint -q "$MOUNT_POINT"; then
+        echo "Error: Not mounted"
+        exit 1
+fi
+
+# Step 2: Is it writable?
+# Try creating a hidden test file; hide the error output, we only need the exit code
+if touch "$MOUNT_POINT/.test_write" 2>/dev/null; then
+        # Write worked: clean up the test file right away
+        rm -f "$MOUNT_POINT/.test_write"
+        echo "Status: Healthy"
+else
+        # Write failed: the filesystem is likely mounted read-only
+        echo "Error: Read-only filesystem"
+fi
+```
+
+- `mountpoint -q` exits non-zero when the path is not an actual mount point, so a plain empty directory doesn't pass.
+- Creating a real file with `touch` is the definitive writability test. Parsing `mount` for `rw` can be wrong after a disk error remounts the drive read-only.
+- `rm -f` runs only after a successful write, which matches "immediately remove the test file".
+
 ### Q4. Writability Check (MCQ)
 
 A critical logging script failed because the `/var/log` partition remounted itself as Read-Only after a disk error. Maya wants to add a definitive check to her "Health Check" script to confirm writable status.
@@ -122,7 +153,7 @@ What is the most reliable method to verify writability in a script?
 
 - [ ] **A.** Check if the directory owner matches the current user.
 - [ ] **B.** Parse the output of `mount` to look for the `rw` flag.
-- [ ] **C.** Attempt to create a file (`touch`) and check the command's exit code (`$?`).
+- [x] **C.** Attempt to create a file (`touch`) and check the command's exit code (`$?`).
 - [ ] **D.** Assume it is writable if the directory exists.
 
 ### Q5. UUID vs Device Name (MCQ)
@@ -131,5 +162,5 @@ Maya writes a mount command using `/dev/sdb1`. Her colleague warns her to use UU
 
 - [ ] **A.** The UUID would also change because it is derived from the device name.
 - [ ] **B.** The system would fail to boot because UUID-based mounts require internet validation.
-- [ ] **C.** The correct drive would still mount because UUID is tied to the partition content, not its device name.
+- [x] **C.** The correct drive would still mount because UUID is tied to the partition content, not its device name.
 - [ ] **D.** Both UUID and device name would fail equally since the drive moved physically.
