@@ -1,26 +1,25 @@
 # Day 36: Shell scripting for DevOps - filesystem management
 
 - **Module:** Linux Shell Scripting and Computer Systems 2
-- **Class:** [Scaler dashboard](https://www.scaler.com/academy/mentee-dashboard/class/577366/assignment/problems)
 
-## Assignment (4)
-
-| # | Problem | Type | Status |
-| --- | --- | --- | --- |
-| 1 | [Persistent Background Jobs](assignments/q1_persistent_background_jobs) | MCQ, Medium | Solved |
-| 2 | [Filesystem vs Directory Usage](assignments/q2_filesystem_vs_directory_usage) | MCQ, Medium | Solved |
-| 3 | [Identifying Devices](assignments/q3_identifying_devices) | MCQ, Medium | Solved |
-| 4 | [Filesystem Type Extraction](assignments/q4_filesystem_type_extraction) | MCQ, Medium | Solved |
-
-## Additional Problems (5)
+## Assignments
 
 | # | Problem | Type | Status |
 | --- | --- | --- | --- |
-| 1 | [Efficient Parallel Waiting](assignments/additional/q1_efficient_parallel_waiting) | MCQ, Medium | Attempted |
-| 2 | [Barrier Synchronization](assignments/additional/q2_barrier_synchronization) | MCQ, Medium | Solved |
-| 3 | [The "Mount" Verifier](assignments/additional/q3_the_mount_verifier) | Lab, Medium | Unsolved |
-| 4 | [Writability Check](assignments/additional/q4_writability_check) | MCQ, Medium | Solved |
-| 5 | [UUID vs Device Name](assignments/additional/q5_uuid_vs_device_name) | MCQ, Medium | Solved |
+| 1 | [Persistent Background Jobs](assignments.md#q1-persistent-background-jobs-mcq) | MCQ, Medium | Solved |
+| 2 | [Filesystem vs Directory Usage](assignments.md#q2-filesystem-vs-directory-usage-mcq) | MCQ, Medium | Solved |
+| 3 | [Identifying Devices](assignments.md#q3-identifying-devices-mcq) | MCQ, Medium | Solved |
+| 4 | [Filesystem Type Extraction](assignments.md#q4-filesystem-type-extraction-mcq) | MCQ, Medium | Solved |
+
+## Additional Problems
+
+| # | Problem | Type | Status |
+| --- | --- | --- | --- |
+| 1 | [Efficient Parallel Waiting](assignments.md#q1-efficient-parallel-waiting-mcq) | MCQ, Medium | Attempted |
+| 2 | [Barrier Synchronization](assignments.md#q2-barrier-synchronization-mcq) | MCQ, Medium | Solved |
+| 3 | [The "Mount" Verifier](assignments.md#q3-the-mount-verifier-lab) | Lab, Medium | Unsolved |
+| 4 | [Writability Check](assignments.md#q4-writability-check-mcq) | MCQ, Medium | Solved |
+| 5 | [UUID vs Device Name](assignments.md#q5-uuid-vs-device-name-mcq) | MCQ, Medium | Solved |
 
 ## Revision Notes
 
